@@ -1,0 +1,7 @@
+com/example/userclient/dto/UserDTO$UserDTOBuilder.class
+com/example/userclient/controller/UserClient.class
+com/example/userclient/dto/UserWithCarsDTO$UserWithCarsDTOBuilder.class
+com/example/userclient/config/UserClientProperties.class
+com/example/userclient/config/UserClientAutoConfig.class
+com/example/userclient/dto/UserDTO.class
+com/example/userclient/dto/UserWithCarsDTO.class
